@@ -3,10 +3,15 @@
 
 bool board_maker(){
     char board[8][8];
+    for(int i=0; i<8; i++){
+        for(int j=0; j<8; j++){
+            board[i][j] = '.';
+        }
+    }
     for( int i = 0; i < 8; i++){
         printf("%d", i + 1);
         for(int j = 0; j < 8; j++){
-            printf(" .");
+            printf(" %c", board[i][j]);
         }
         printf("\n");
     }
