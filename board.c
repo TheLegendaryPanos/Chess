@@ -2,19 +2,19 @@
 #include <stdbool.h>
 
 bool board_maker(){
-
-    for(int i = 0; i < 8; i++){
-        printf(" ______");
-    }
-    printf("\n\n\n");
+    char board[8][8];
     for( int i = 0; i < 8; i++){
-        printf("|\n|\n|");
+        printf("%d", i + 1);
         for(int j = 0; j < 8; j++){
-            printf("      |\n      |\n");
-            printf("______|");
+            printf(" .");
         }
         printf("\n");
     }
+    printf(" ");
+    for(int i = 65; i < 73; i++){
+        printf(" %c", i);
+    }
+    printf("\n");
     return true;
 }
 
